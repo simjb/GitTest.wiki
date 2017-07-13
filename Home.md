@@ -22,3 +22,4 @@
 * 용어2
 
 [Test1] https://github.com/simjb/GitTest/wiki/Test1
+[[미생성된 문서]] https://github.com/simjb/GitTest/wiki/Test2
